@@ -1,1 +1,1 @@
-Welcome to the CLab wiki!
+[vs(Visual Studio)用](https://github.com/TarosGitHub/CLab/wiki/vs(Visual-Studio))
